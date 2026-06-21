@@ -1,1 +1,79 @@
-print("VEDANT SHANKAR JHA")
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Vedant Shankar Jha</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #0d1117;
+      font-family: 'Segoe UI', sans-serif;
+      padding: 20px;
+    }
+    .card {
+      max-width: 600px;
+      text-align: center;
+    }
+    h1 {
+      color: #f0f6fc;
+      font-size: 2.8rem;
+      letter-spacing: 2px;
+      border-bottom: 3px solid #58a6ff;
+      padding-bottom: 12px;
+      margin-bottom: 8px;
+    }
+    .tagline {
+      color: #58a6ff;
+      font-size: 1rem;
+      letter-spacing: 1px;
+      margin-bottom: 24px;
+      text-transform: uppercase;
+    }
+    p.bio {
+      color: #c9d1d9;
+      font-size: 1.05rem;
+      line-height: 1.7;
+      margin-bottom: 24px;
+    }
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      justify-content: center;
+    }
+    .tag {
+      background: #161b22;
+      border: 1px solid #30363d;
+      color: #58a6ff;
+      padding: 6px 14px;
+      border-radius: 20px;
+      font-size: 0.85rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>VEDANT SHANKAR JHA</h1>
+    <div class="tagline">ENTC Engineer · Operations Executive, CPC</div>
+    <p class="bio">
+      B.Tech student in Electronics & Telecommunication Engineering at
+      Government College of Engineering, Chhatrapati Sambhajinagar.
+      Passionate about management, marketing, and mentoring students
+      through competitive exam prep. Active in student leadership —
+      coordinating events, building content, and leading initiatives
+      at College Pe Charcha.
+    </p>
+    <div class="tags">
+      <span class="tag">Student Council</span>
+      <span class="tag">Class Representative</span>
+      <span class="tag">Event Coordination</span>
+      <span class="tag">Content Creation</span>
+      <span class="tag">Royal Enfield Rider</span>
+    </div>
+  </div>
+</body>
+</html>
